@@ -7,7 +7,7 @@ Esta es la primera práctica de interfaces multimodales de la asignatura "Interf
 - Implementar un script para controlar el movimiento del guerrero hacia su objetivo.
 - Hacer que el guerrero mire hacia el objetivo mientras se desplaza.
 - Detectar cuándo alcanza al objetivo y reproducir el sonido mediante AudioSource.PlayOneShot().
-<img width="1280" height="720" alt="Ejercicio1" src="https://github.com/user-attachments/assets/984db925-d81a-4004-b6be-f2d27eb19f71" />
+Video: https://github.com/user-attachments/assets/01d73ec2-35d0-41fe-95ab-440de911a01a
 Resultado: cuando el guerrero alcanza al otro, se reproduce automáticamente el sonido seleccionado.
 
 
@@ -19,7 +19,7 @@ Resultado: cuando el guerrero alcanza al otro, se reproduce automáticamente el 
 - Asignar el clip al componente AudioSource.
 - Reproducir el sonido mediante AudioSource.Play().
 - Implementar el control de reproducción y detención mediante la tecla R.
-<img width="1280" height="720" alt="Ejercicio2" src="https://github.com/user-attachments/assets/faef192d-eaf4-42c9-8b39-618df69ae4cb" />
+Video: https://github.com/user-attachments/assets/7b45a98a-f7d1-4e32-891d-ec96f69345e6
 Resultado: al pulsar R comienza la captura y reproducción del sonido del micrófono. Al pulsarla nuevamente, se detienen ambas.
 
 # Hitos Ejercicio 3-4-5 (TV)
